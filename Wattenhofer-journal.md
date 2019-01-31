@@ -23,6 +23,9 @@ Switched to a basic transparent shader on tutorials.  Drawback is that it's not 
 ![transparent vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/transparent-vs-standard.PNG)  
 Transparent vs standard
 
+Realized that it's better not to use standard shader, because specular highlights will have to be computed using Kajiya-Kay anyway.  The standard shader doesn't offer anything that we can use, from what I understand.  
+
+
 
 
 ## Total hours: 7
