@@ -13,4 +13,10 @@ Deleted repo and recreated.  Structured project so external asset files are in a
 
 Brushed up on some computer graphics concepts.  Gouraud, Phong, BRDF shading; and wrapped diffuse lighting.
 
-## Total hours: 5
+### 1/31/19 (2 hours)
+
+Started to created shader.  Started with boilerplate surface shader; not pretty.
+
+Switched to a basic transparent shader on tutorials.  Drawback is that it's not a surface shader so can't use Unity's built-in PBS lighting.  Not sure if that will be a problem or not.
+
+## Total hours: 7
