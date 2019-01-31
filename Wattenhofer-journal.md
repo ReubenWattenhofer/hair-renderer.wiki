@@ -16,10 +16,12 @@ Brushed up on some computer graphics concepts.  Gouraud, Phong, BRDF shading; an
 ### 1/31/19 (2 hours)
 
 Started to created shader.  Started with boilerplate surface shader; not pretty.  
-![blacksmith vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/blacksmith-vs-standard.PNG "Blacksmith vs standard")
+![blacksmith vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/blacksmith-vs-standard.PNG)  
+Blacksmith shader vs standard
 
 Switched to a basic transparent shader on tutorials.  Drawback is that it's not a surface shader so can't use Unity's built-in PBS lighting.  Not sure if that will be a problem or not.  
-![transparent vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/transparent-vs-standard.PNG "Transparent vs standard")
+![transparent vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/transparent-vs-standard.PNG)  
+Transparent vs standard
 
 
 
