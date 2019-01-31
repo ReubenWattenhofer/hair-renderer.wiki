@@ -13,7 +13,7 @@ Deleted repo and recreated.  Structured project so external asset files are in a
 
 Brushed up on some computer graphics concepts.  Gouraud, Phong, BRDF shading; and wrapped diffuse lighting.
 
-### 1/31/19 (2 hours)
+### 1/31/19 (3 hours)
 
 Started to created shader.  Started with boilerplate surface shader; not pretty.  
 ![blacksmith vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/blacksmith-vs-standard.PNG)  
@@ -24,8 +24,14 @@ Switched to a basic transparent shader on tutorials.  Drawback is that it's not 
 Transparent vs standard
 
 Realized that it's better not to use standard shader, because specular highlights will have to be computed using Kajiya-Kay anyway.  The standard shader doesn't offer anything that we can use, from what I understand.  
+![transparent vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/standard-with-transparency.PNG)  
+Note the specular reflections - we don't want Unity to handle this using some default lighting model.
+
+Implemented alpha cutoff and hair coloring.
+![alpha cutoff and hair color](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/basic-with-alpha-cutoff.PNG)  
+Note the lack of specular highlights - this is where Kajiya-Kay comes in.
 
 
 
 
-## Total hours: 7
+## Total hours: 8
