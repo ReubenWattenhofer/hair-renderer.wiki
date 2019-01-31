@@ -1,4 +1,4 @@
-### 1/30/19 (3 hours)
+### 1/30/19 (5 hours)
 
 Started Unity project.  Created Github repo for it.  Looked into standard techniques for hair rendering in Unity and
 Unreal.
@@ -11,4 +11,6 @@ Began looking at shader code.
 
 Deleted repo and recreated.  Structured project so external asset files are in a separate folder (not the default behavior unfortunately).  Read asset readme -- explains the code on a high level.
 
-## Total hours: 3
+Brushed up on some computer graphics concepts.  Gouraud, Phong, BRDF shading; and wrapped diffuse lighting.
+
+## Total hours: 5
