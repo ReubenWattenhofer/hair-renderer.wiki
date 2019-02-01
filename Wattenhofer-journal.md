@@ -13,7 +13,7 @@ Deleted repo and recreated.  Structured project so external asset files are in a
 
 Brushed up on some computer graphics concepts.  Gouraud, Phong, BRDF shading; and wrapped diffuse lighting.
 
-### 1/31/19 (3 hours)
+### 1/31/19 (4 hours)
 
 Started to create shader.  Started with boilerplate surface shader; not pretty.  
 ![blacksmith vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/blacksmith-vs-standard.PNG)  
@@ -23,15 +23,15 @@ Switched to a basic transparent shader on tutorials.  Drawback is that it's not 
 ![transparent vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/transparent-vs-standard.PNG)  
 Transparent vs standard
 
-Realized that it's better not to use standard shader, because specular highlights will have to be computed using Kajiya-Kay anyway.  The standard shader doesn't offer anything that we can use, from what I understand.  
+Fixed transparency for standard shader.  Realized that it's better not to use standard shader, because specular highlights will have to be computed using Kajiya-Kay anyway.  The standard shader doesn't offer anything that we can use, from what I understand.  
 ![transparent vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/standard-with-transparency.PNG)  
 Note the (exaggerated) specular reflections - we don't want Unity to handle this using some default lighting model.
 
-Implemented alpha cutoff and hair coloring.
+Implemented alpha cutoff and hair coloring for basic (non standard type) shader.
 ![alpha cutoff and hair color](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/basic-with-alpha-cutoff.PNG)  
 Note the lack of specular highlights - this is where Kajiya-Kay comes in.
 
+Looked into modern hair rendering techniques for video games; HairWorks for Witcher 3 in particular.
 
 
-
-## Total hours: 8
+## Total hours: 9
