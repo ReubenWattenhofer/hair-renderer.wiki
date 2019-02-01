@@ -15,7 +15,7 @@ Brushed up on some computer graphics concepts.  Gouraud, Phong, BRDF shading; an
 
 ### 1/31/19 (3 hours)
 
-Started to created shader.  Started with boilerplate surface shader; not pretty.  
+Started to create shader.  Started with boilerplate surface shader; not pretty.  
 ![blacksmith vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/blacksmith-vs-standard.PNG)  
 Blacksmith shader vs standard
 
@@ -25,7 +25,7 @@ Transparent vs standard
 
 Realized that it's better not to use standard shader, because specular highlights will have to be computed using Kajiya-Kay anyway.  The standard shader doesn't offer anything that we can use, from what I understand.  
 ![transparent vs standard](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/standard-with-transparency.PNG)  
-Note the specular reflections - we don't want Unity to handle this using some default lighting model.
+Note the (exaggerated) specular reflections - we don't want Unity to handle this using some default lighting model.
 
 Implemented alpha cutoff and hair coloring.
 ![alpha cutoff and hair color](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/basic-with-alpha-cutoff.PNG)  
