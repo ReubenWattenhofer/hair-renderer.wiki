@@ -1,3 +1,5 @@
+## Week 4
+
 ### 1/30/19 (5 hours)
 
 Started Unity project.  Created Github repo for it.  Looked into standard techniques for hair rendering in Unity and
@@ -33,5 +35,13 @@ Note the lack of specular highlights - this is where Kajiya-Kay comes in.
 
 Looked into modern hair rendering techniques for video games; HairWorks for Witcher 3 in particular.
 
+## Week 5
 
-## Total hours: 9
+### 2/5/19 (1.5 hours)
+
+Imported ICT asset that Kalle put together for me.  Created a new scene with the assets (didn't realize there was one already included until after).  Unpacked one of the hair meshes, and assigned the basic hair shader to every hair material.  Unlike the blacksmith shader, each hair ribbon has a material/shader that needs to be assigned to it.  Will ask Kalle if that's the intent.
+
+![https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ICT_basic.PNG)  
+Curly hair with basic shader
+
+## Total hours: 10.5
