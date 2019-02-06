@@ -41,7 +41,7 @@ Looked into modern hair rendering techniques for video games; HairWorks for Witc
 
 Imported ICT asset that Kalle put together for me.  Created a new scene with the assets (didn't realize there was one already included until after).  Unpacked one of the hair meshes, and assigned the basic hair shader to every hair material.  Unlike the blacksmith shader, each hair ribbon has a material/shader that needs to be assigned to it.  Will ask Kalle if that's the intent.
 
-![https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ICT_basic.PNG)  
+![Curly hair with basic shader](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ICT_basic.PNG)  
 Curly hair with basic shader
 
 ## Total hours: 10.5
