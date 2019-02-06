@@ -44,11 +44,13 @@ Imported ICT asset that Kalle put together for me.  Created a new scene with the
 ![Curly hair with basic shader](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ICT_basic.PNG)  
 Curly hair with basic shader
 
-### 2/6/19 (2.5 hours)
+### 2/6/19 (4 hours)
 
 Changed lighting in project to linear lighting per Kalle's request -- apparently how the textures are saved.  Added camera movement script from Blacksmith shader to new scene.  Implemented albedo, alpha, and brightness maps (basically modified the shader to work with the ICT data rather than for the Blacksmith).  Read about linear vs gamma lighting.  Finally feel that I understand it (spent a few days last summer reading about it but didn't quite get it).
 
 ![Basic shader with basic textures working](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/basic_with_albedo_alpha_brightness.PNG)  
 Hair gets brighter towards the bottom due to brightness maps.  Also notice how the face looks less washed out compared to the previous screenshot.  This is because we are using linear rather than gamma lighting.
 
-## Total hours: 13.0
+Read about normal maps and tangent space.  Still unsure how Unity chooses tangent for every vertex to achieve consistency, but it does.  Started to implement normal map reading/converting from tangent space to camera space.
+
+## Total hours: 14.5
