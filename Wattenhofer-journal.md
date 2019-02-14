@@ -53,4 +53,22 @@ Hair gets brighter towards the bottom due to brightness maps.  Also notice how t
 
 Read about normal maps and tangent space.  Still unsure how Unity chooses tangent for every vertex to achieve consistency, but it does.  Started to implement normal map reading/converting from tangent space to camera space.
 
-## Total hours: 14.5
+## Week 6
+
+### 2/12/19 (3 hours)
+
+Worked on setting up infrastructure for shader.  Read about lighting.  Calculated light and view direction and tested with a basic lighting function to make sure they were working properly.  Read about Unity built-in shader variables and functions.
+
+Added specular shift texture from the [SIGGRAPH slides link](http://web.engr.oregonstate.edu/~mjb/cs519/Projects/Papers/HairRendering.pdf "SIGGRAPH slides") (This will probably be temporary).  Began implementing the KK shader from the slides.
+
+### 2/13/19 (2 hours)
+
+Finished converting the KK shader.  Added the "sparkle" noise texture from the SIGGRAPH slides.  No obvious difference in the secondary highlight where it applies, but I was testing with dark hair/hightlights.
+
+![KK with exaggerated highlights](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_highlights_exaggerated.PNG)  
+There are two specular highlights, colored yellow and red here for demonstration.
+
+![KK with realistic highlights](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_highlights_realistic_with_secondary_sparkle.PNG)  
+Example with realistic hightlights.  From what I can tell so far, one is supposed to be white while the other is a brighter version of the hair color.
+
+## Total hours: 19.5
