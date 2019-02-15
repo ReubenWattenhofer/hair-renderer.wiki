@@ -71,4 +71,11 @@ There are two specular highlights, colored yellow and red here for demonstration
 ![KK with realistic highlights](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_highlights_realistic_with_secondary_sparkle.PNG)  
 Example with realistic highlights.  From what I can tell so far, one is supposed to be white while the other is a brighter version of the hair color.
 
-## Total hours: 19.5
+### 2/14/19 (3 hours)
+
+Cleaned code and put it back in the repo.  Looked over a few Unity shader examples.  Fixed some bugs in the lighting (a few vectors weren't in the same space).  Still have a pretty bad problem with the highlights.  I think it's because I'm not using the right tangent vector (using Unity's built-in tangent).  I'll take a look at the Blacksmith shader and see how they calculated their tangents.
+
+![KK highlight bug](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_highlights_wrong.PNG)  
+Notice the strange cutoff in the highlights.  There shouldn't be a "focal point" either.
+
+## Total hours: 22.5
