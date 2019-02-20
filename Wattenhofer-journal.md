@@ -78,4 +78,26 @@ Cleaned code and put it back in the repo.  Looked over a few Unity shader exampl
 ![KK highlight bug](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_highlights_wrong.PNG)  
 Notice the strange cutoff in the highlights.  There shouldn't be a "focal point" either.
 
-## Total hours: 22.5
+### 2/15/19 (2 hours)
+
+Met with Dr. Dulimarta to discuss current state of project; he seems happy with the current progress.  Made a list of questions to ask Kalle.  Wrote a script to debug mesh tangents, but doesn't work yet.
+
+Wasn't able to meet with Kalle today.
+
+## Week 7
+
+### 2/18/19 (2.5 hours)
+
+Read about depth sorting algorithms.  Looked at Blacksmith shader code to see how they sort their hair.  Looked over a few hair rendering articles to get more ideas for the project.  It seems that after I get the lighting and sorting done, self-shadowing would be a good next step.  Very important for light hair.
+
+### 2/19/19 (4.5 hours)
+
+Continued to read about depth sorting algorithms, as well as looking at the Blacksmith shader.  It seems they sort the hair every frame based on the current view direction.
+
+It seems that I will have to combine the meshes to render the hair in a properly sorted way.  This leads to some pretty big problems with the current shader.  Namely, I will only be able to use one texture/normal/etc map for the entire head.  This is how the Blacksmith shader does it, with separate hair patches on one texture.  The perk is that there should be some performance increases by using one material and shader.  Performance seems fine with current method (70fps, and it may be capped), but the conditions aren't very strenuous.
+
+Looked into Unity meshes, including mesh filter, mesh renderer, and combining meshes programmatically.  Fixed my mesh debugger, and added support to visualize normals and binormals as well.  They all seem to be perfect, and it looks like I should be using the binormals in my shading calculations.
+
+Discovered some bugs in my shader (tangents and normals were in camera space not world space).  Fixed the issue but the lighting error remains.  I will need to visualize the tangents/normals in the shader to figure out what's wrong.
+
+## Total hours: 29.5
