@@ -100,4 +100,15 @@ Looked into Unity meshes, including mesh filter, mesh renderer, and combining me
 
 Discovered some bugs in my shader (tangents and normals were in camera space not world space).  Fixed the issue but the lighting error remains.  I will need to visualize the tangents/normals in the shader to figure out what's wrong.
 
-## Total hours: 29.5
+### 2/20/19 (2.5 hours)
+
+Recalled Dr. Dulimarta's suggestion to use normal matrix, and realized I should use it.  Used Unity's built-in normal matrix (UNITY_MATRIX_IT_MV).  Also realized the light direction was backwards and fixed it.  After this, the highlights were fixed.
+
+Tweaked specular exponent values using Blacksmith shader values.  No noticeable effect, but it is important as distance increases I think.
+
+Modified file structure slightly (created master directory so that the Unity package can be unpacked cleanly).
+
+![KK highlights fixed](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_specular_fixed.PNG)  
+Highlights fixed.  Beautiful.
+
+## Total hours: 32.0
