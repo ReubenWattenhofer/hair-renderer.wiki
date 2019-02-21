@@ -108,7 +108,7 @@ Tweaked specular exponent values using Blacksmith shader values.  No noticeable 
 
 Modified file structure slightly (created master directory so that the Unity package can be unpacked cleanly).
 
-![KK highlights fixed](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_specular_fixed.PNG)  
+![KK highlights fixed](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_specular_fixed2.PNG)  
 Highlights fixed.  Beautiful.
 
 ## Total hours: 32.0
