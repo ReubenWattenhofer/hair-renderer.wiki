@@ -111,4 +111,13 @@ Modified file structure slightly (created master directory so that the Unity pac
 ![KK highlights fixed](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_specular_fixed2.PNG)  
 Highlights fixed.  Beautiful.
 
-## Total hours: 32.0
+### 2/22/19 (5 hours)
+
+Started mesh sorter.  Talked with Kalle about project status.  He pointed out that I didn't have z buffering on, and alpha cutoff isn't working properly.  Turned z buffering on, but there are problems with complicated hair strands.  He also suggested looking into order-independent transparency rather than sorting the meshes.  It seems that Unity does not have this feature built-in (there are some in the asset store), so I would have to implement it myself.
+
+Asked about next steps for the project.  Kalle was open to exploring more complicated hair models after I get the ribbon patch model working.  He also suggested making the shader as modular as possible to work with different hair models.
+
+![KK zwrite on](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_zwrite_on.PNG)  
+Note how some of the hair curls are partially overwritten.  This may not become an issue with mesh sorting implemented.
+
+## Total hours: 37.0
