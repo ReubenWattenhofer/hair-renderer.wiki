@@ -120,4 +120,22 @@ Asked about next steps for the project.  Kalle was open to exploring more compli
 ![KK zwrite on](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/kk_zwrite_on.PNG)  
 Note how some of the hair curls are partially overwritten.  This may not become an issue with mesh sorting implemented.
 
-## Total hours: 37.0
+## Week 8
+
+Midterm week.  Busy with exams and class projects.
+
+Talked with Dr. Dulimarta about clipping issues.  Some of the hair curls are visible when the rest of the strand isn't.  He advised checking for mesh collisions and removing intersecting parts of the hair.
+
+## Week 9
+
+Spring break.
+
+## Week 10
+
+### 3/12/19 (4 hours)
+
+Completed basic hair sorter; it sorts in view space, back to front.  It seems to work; I disabled z buffer to make sure the ribbons are being rendered in the right order.  The real test will be with blonde hair, to make sure the transparency looks right.  A before/after especially.  Will also have to remember to add ability to disable each shader effect at will.
+
+Added per-frame update.  Incredibly slow (2 fps).  Not sure it works; I moved around and saw some artifacts, but hard to tell what's causing it due to slow framerate.  The vertices are probably being copied by value rather than as references.  That, and the sorting is slow due the fact that I iterate over all 100k vertices every frame.  Haha.
+
+## Total hours: 41.0
