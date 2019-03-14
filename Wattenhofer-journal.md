@@ -138,4 +138,12 @@ Completed basic hair sorter; it sorts in view space, back to front.  It seems to
 
 Added per-frame update.  Incredibly slow (2 fps).  Not sure it works; I moved around and saw some artifacts, but hard to tell what's causing it due to slow framerate.  The vertices are probably being copied by value rather than as references.  That, and the sorting is slow due the fact that I iterate over all 100k vertices every frame.  Haha.
 
-## Total hours: 41.0
+### 3/13/19 (3 hours)
+
+Looked at Blacksmith shader to see how they do runtime sorting.  Apparently they sort the indices rather than the vertices.  This would result in faster copy time I suppose (factor of 3?), though I'm not positive the memcopy is the issue.  Did some reading about Unity meshes and they are supposedly [very slow to update](https://answers.unity.com/questions/321428/adding-mesh-collider-in-run-time-slow.html) due to how the rendering/engine pipeline is set up.  But that article might not be related.
+
+Calculated center of each submesh to use when doing distance-from-camera calculations.  Not as flexible as the original method, but very fast (no FPS drop).  FPS still drops to 2 when combined with vertex sorting.
+
+Decided to implement sorting by indices.  Wrote code to find which indices from the merged mesh belong to each submesh.  Not working yet (doesn't find any indices).
+
+## Total hours: 44.0
