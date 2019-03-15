@@ -146,4 +146,10 @@ Calculated center of each submesh to use when doing distance-from-camera calcula
 
 Decided to implement sorting by indices.  Wrote code to find which indices from the merged mesh belong to each submesh.  Not working yet (doesn't find any indices).
 
-## Total hours: 44.0
+### 3/14/19 (2 hours)
+
+Worked on sorting by indices.  Compared vertices by (small) distance instead of exact values, which seemed to detect the submeshes.
+
+Discovered that modifying an outside array and assigning the mesh indices (or vertices) to that array is much faster than directly modifying the mesh's attributes.  This is where the FPS drop occurs.  Neither sorting by vertices or indices is working yet however.
+
+## Total hours: 46.0
