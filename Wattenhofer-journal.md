@@ -159,4 +159,10 @@ Vertex sorting travesty
 ![Vertex sorting](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/index_sorting_static_vertices2.PNG)  
 Index sorting catastrophe
 
-## Total hours: 46.0
+### 3/15/19 (3 hours)
+
+Talked with Dr. Dulimarta.  He recommended using the Depth Sorting algorithm per triangle, and explained it.  I implemented a crude version of it just to gauge speed.  Incredibly slow, though perhaps not implemented correctly.  Also, he was under the impression that the camera would not move during runtime, meaning it would only need to be run once anyway.  Will have to see what's wrong.
+
+Added to the Readme, including a project description and setup guide.
+
+## Total hours: 49.0
