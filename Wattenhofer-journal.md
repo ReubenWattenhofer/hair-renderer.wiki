@@ -152,4 +152,11 @@ Worked on sorting by indices.  Compared vertices by (small) distance instead of 
 
 Discovered that modifying an outside array and assigning the mesh indices (or vertices) to that array is much faster than directly modifying the mesh's attributes.  This is where the FPS drop occurs.  Neither sorting by vertices or indices is working yet however.
 
+![Vertex sorting](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/vertex_sorting_static_indices.PNG)  
+Vertex sorting travesty
+
+![Vertex sorting](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/index_sorting_static_vertices.PNG)  
+![Vertex sorting](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/index_sorting_static_vertices2.PNG)  
+Index sorting catastrophe
+
 ## Total hours: 46.0
