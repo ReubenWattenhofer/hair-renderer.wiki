@@ -165,4 +165,14 @@ Talked with Dr. Dulimarta.  He recommended using the Depth Sorting algorithm per
 
 Added to the Readme, including a project description and setup guide.
 
-## Total hours: 49.0
+## Week 11
+
+### 3/19/19 (10 hours)
+
+Fixed transparency bug (was reading alpha channel from alpha texture instead of rgb channel).  Added partial transparency with alpha multiplier slide.  Added ambient lighting; includes intensity (0 to 1) and ambient color.
+
+Talked with Kalle about current project status.  He recommended per-triangle sorting using octrees or kd trees.  He also recommended looking into order-independent transparency (OIT) as an alternative, specifically a-buffer rendering.
+
+Read about deep opacity maps and OIT.  Prepared for computer graphics class presentation (on this project).  Set up Unity with the hair renderer on my laptop, gave it a test run. 27-30 fps, not bad for integrated graphics card and i3 processor.  Read about Gouraud and Phong shading and Blinn halfway vector.  Reread Kajiya-Kay and Marschner model explanations.
+
+## Total hours: 59.0
