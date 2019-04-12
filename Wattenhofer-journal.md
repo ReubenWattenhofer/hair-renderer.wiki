@@ -217,7 +217,7 @@ Continued to read about deep opacity maps and multipass shaders.
 
 ### 4/10/19 (7.5 hours)
 
-Successfully read and use main camera depth texture.  Had to write custom depth shader to include culled fragment depth (we render culled fragments since hair is always visible).  The alternative would be to use double-sided ribbon patches in the hair model, which shouldn't (?) slow rendering time but doesn't really have any advantage beyond removing the extra cull depth pass.
+Successfully read and used main camera depth texture.  Had to write custom depth shader to include culled fragment depth (we render culled fragments since hair is always visible).  The alternative would be to use double-sided ribbon patches in the hair model, which shouldn't (?) slow rendering time but doesn't really have any advantage beyond removing the extra cull depth pass.
 
 Implemented command buffer, and figured out how to write to custom textures during runtime.
 
