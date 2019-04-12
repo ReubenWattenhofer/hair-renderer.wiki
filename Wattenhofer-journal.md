@@ -167,7 +167,7 @@ Added to the Readme, including a project description and setup guide.
 
 ## Week 11
 
-### 3/19/19 (10 hours)
+### 3/19/19 (11 hours)
 
 Fixed transparency bug (was reading alpha channel from alpha texture instead of rgb channel).  Added partial transparency with alpha multiplier slide.  Added ambient lighting; includes intensity (0 to 1) and ambient color.
 
@@ -175,4 +175,60 @@ Talked with Kalle about current project status.  He recommended per-triangle sor
 
 Read about deep opacity maps and OIT.  Prepared for computer graphics class presentation (on this project).  Set up Unity with the hair renderer on my laptop, gave it a test run. 27-30 fps, not bad for integrated graphics card and i3 processor.  Read about Gouraud and Phong shading and Blinn halfway vector.  Reread Kajiya-Kay and Marschner model explanations.
 
-## Total hours: 59.0
+Made short powerpoint for presentation.
+
+### 3/20/19 (0.5 hours)
+
+Presented current work for the computer graphics class (I'm not a student).  Talked about Kajiya-Kay model and Marschner, and demoed project.
+
+## Week 12
+
+### 3/28/19 (3 hours)
+
+Worked on mesh sorting script.  Attempted to use Blacksmith shader's implementation.  Not working yet.
+
+### 3/29/19 (4 hours)
+
+Met with Dr. Dulimarta to talk about current progress.
+
+Continued to work on mesh sorting script.  No luck.
+
+Talked with Kalle about progress.  Agreed that it's better to move on to another technique for now, and deal with transparency later.  I said I'd start implementing deep opacity maps, and he recommended testing the overall shader performance afterward by subdividing the hair ribbons via Blender or Maya (I don't have a Maya license).
+
+Emailed Dr. Dulimarta with planned schedule for the remainder of the semester.
+
+## Week 13
+
+Did not work on project.  Busy with AI machine learning project (due next week).
+
+## Week 14
+
+### 4/8/19 (5 hours)
+
+Read about deep opacity maps.  Looked into creating runtime textures and multipass shaders in Unity.  Deep opacity maps requires three passes.  The first sets up the depth map, the second sets up the opacity layers, and the third is where the rendering actually occurs.
+
+Asked Kalle for advice, and he recommended looking into command buffers.
+
+### 4/9/19 (4 hours)
+
+Read about rendering depth textures.  Discovered Unity can generate depth textures for each camera if the setting is enabled.
+
+Continued to read about deep opacity maps and multipass shaders.
+
+### 4/10/19 (7.5 hours)
+
+Successfully read and use main camera depth texture.  Had to write custom depth shader to include culled fragment depth (we render culled fragments since hair is always visible).  The alternative would be to use double-sided ribbon patches in the hair model, which shouldn't (?) slow rendering time but doesn't really have any advantage beyond removing the extra cull depth pass.
+
+Implemented command buffer, and figured out how to write to custom textures during runtime.
+
+### 4/11/19 (5.5 hours)
+
+Realized that the depth buffer needs to be from the light's perspective, not the camera.  Read about generating and using shadow maps in Unity.  Still haven't figured out how to deal with cascades elegantly (can be 1, 2 or 4 cascades written to the shadow map, and they aren't all equally sized).
+
+Decided to attach a camera to the light and use the depth texture rendered by it.  The camera also provides the view and projection matrices we'll need to sample the deep opacity map.  But there's the additional rendering time to consider.  Not happy about it.  Also, the depth texture only sees the hair if there is an opaque material attached.  This also allows shadow casting, which is bad because there aren't any shadows under discarded transparent fragments.
+
+Tried to figure out how to sample the light depth map, but no luck yet.
+
+
+
+## Total hours: 89.5
