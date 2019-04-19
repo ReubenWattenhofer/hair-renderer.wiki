@@ -229,6 +229,38 @@ Decided to attach a camera to the light and use the depth texture rendered by it
 
 Tried to figure out how to sample the light depth map, but no luck yet.
 
+### 4/12/19 (0.5 hours)
+
+Met with Dr. Dulimarta and talked about current progress.
+
+## Week 14
+
+### 4/15/19 (1 hour)
+
+Worked on shader.  Skyped with Kalle about current status.  He suggested trying to finish hair sorting if I couldn't make any progress on deep opacity maps.
+
+### 4/18/19 (7 hours)
+
+Figured out how to transform from world to lightspace.  Debugged using a checkerboard texture and by coloring the fragments to indicate screenspace x/y, per Kalle's recommendations.
+
+Created custom depth map using the depth camera's near and far planes, passed in as shader variables.  This was because I couldn't figure out how the Unity depth maps are being calculated -- the results were different even when I linearized the depth maps.
+
+Got deep opacity map working.  not efficient (rendering to two render textures rather than one, for instance).  And there are some bugs.  For instance, any hair fragments behind the head should automatically have 0 opacity.  To do this, I will have to render a separate depth/shadow map for the head and use it to compare against.  Shouldn't be too hard.  Also, interpolating between the 3 opacity layers isn't smooth; will have to figure out what's going on there.
+
+![No self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	deep_opacity_disabled.PNG)  
+No self shadowing
+
+![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	deep_opacity_demonstration.PNG)
+With self shadowing
+
+![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	deep_opacity_interpolation.PNG)
+Opacity values - whiter is higher opacity, therefore darker hair
+
+![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	 	deep_opacity_layers.PNG)
+Opacity layers, blue being lowest (darkest) layer
+
+![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	 	deep_opacity_layer_interpolation_colored.PNG)
+Opacity layers with interpolation -- there should be a smooth transition, no abrupt color changes, unlike what is being seen here.
 
 
-## Total hours: 89.5
+## Total hours: 98.0
