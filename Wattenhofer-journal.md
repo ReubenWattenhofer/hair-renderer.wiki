@@ -247,19 +247,19 @@ Created custom depth map using the depth camera's near and far planes, passed in
 
 Got deep opacity map working.  not efficient (rendering to two render textures rather than one, for instance).  And there are some bugs.  For instance, any hair fragments behind the head should automatically have 0 opacity.  To do this, I will have to render a separate depth/shadow map for the head and use it to compare against.  Shouldn't be too hard.  Also, interpolating between the 3 opacity layers isn't smooth; will have to figure out what's going on there.
 
-![No self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	deep_opacity_disabled.PNG)  
+![No self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/deep_opacity_disabled.PNG)  
 No self shadowing
 
-![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	deep_opacity_demonstration.PNG)
+![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/deep_opacity_demonstration.PNG)  
 With self shadowing
 
-![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	deep_opacity_interpolation.PNG)
+![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/deep_opacity_interpolation.PNG)  
 Opacity values - whiter is higher opacity, therefore darker hair
 
-![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	 	deep_opacity_layers.PNG)
+![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/deep_opacity_layers.PNG)  
 Opacity layers, blue being lowest (darkest) layer
 
-![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/ 	 	deep_opacity_layer_interpolation_colored.PNG)
+![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/deep_opacity_layer_interpolation_colored.PNG)  
 Opacity layers with interpolation -- there should be a smooth transition, no abrupt color changes, unlike what is being seen here.
 
 
