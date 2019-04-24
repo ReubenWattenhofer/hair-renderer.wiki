@@ -262,5 +262,26 @@ Opacity layers, blue being lowest (darkest) layer
 ![Self shadowing](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/journal-files/deep_opacity_layer_interpolation_colored.PNG)  
 Opacity layers with interpolation -- there should be a smooth transition, no abrupt color changes, unlike what is being seen here.
 
+### 4/19/19 (0.5 hours)
 
-## Total hours: 98.0
+Talked with Dr. Dulimarta about project status.  He asked why the deep opacity map has three layers instead of just interpolating between one layer.  The best answer I could think of is to increase accuracy of opacity for sparse "clumps" in the mesh.  This isn't something that most hair styles would have to worry about, though.
+
+Dr. Dulimarta gave some recommendations for things to include in my final writeup, such as including a color histogram to show how the opacity map affects light transmission.
+
+## Week 15
+
+### 4/23/19 (3 hours)
+
+Found and fixed some important bugs in Kajiya-Kay implementation.  Also fixed the interaction between ambient lighting and the opacity map.
+
+Continued to work on the deep opacity map.
+
+### 4/24/19 (3 hours)
+
+Finished the deep opacity map implementation.  Added culled fragment depth and opacity calculation - I had previously been ignoring culled fragments in the opacity map, which creates pretty significant lighting issues.  I did need to add a separate pass to do so, however, due to some bugs in how culled fragments work in the z-buffer (this is my assumption since my depth values weren't always using the closest values when I combined culled and non-culled fragments in a single pass).
+
+Also added a depth map for the head.  This let me use the head depth instead of the hair depth where applicable, resulting in more realistic opacity.
+
+Added shader parameters to toggle the opacity map, as well as to display the opacity layers or opacity values.
+
+## Total hours: 104.5
