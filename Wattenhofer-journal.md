@@ -284,4 +284,18 @@ Also added a depth map for the head.  This let me use the head depth instead of 
 
 Added shader parameters to toggle the opacity map, as well as to display the opacity layers or opacity values.
 
-## Total hours: 104.5
+### 4/25/19 (17 hours)
+
+Got the transparency mostly working, though there are artifacts on the hair surface and I have no idea why.
+
+Wrote the report (can be found [here](https://github.com/ReubenWattenhofer/hair-renderer/blob/master/Report.docx)).  Met with Dr. Dulimarta for the last time, and he asked me about the various features.  He also asked for me to discuss the limitations in more detail, and to include a profile report if it could be done without much hassle.
+
+### 4/28/19 (3.5 hours)
+
+Modified report per Dulimarta's requests.  Unity has a powerful profiling tool, which made it easy to get the information.
+
+### 4/29/19 (2 hour)
+
+Updated readme, and cleaned up code a bit more (organized the shaders).  Talked with Kalle about the project, and told him I planned to clean up the transparency artifacts at the very least, and to see if I could get rid of the head outline under the hair.
+
+## Total hours: 127.0
